@@ -1,3 +1,5 @@
+Purpose: Answer business questions using SQL.
+
 -- Project: Retail Sales Analysis Using MySQL
 -- File: 03_retail_sales_analysis.sql
 -- Purpose: Analyse sales performance and answer business questions.
